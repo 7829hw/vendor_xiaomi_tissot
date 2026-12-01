@@ -28,8 +28,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/tissot/proprietary/vendor/etc/camera/s5k5e8_ofilm_chromatix.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/s5k5e8_ofilm_chromatix.xml
 
 PRODUCT_PACKAGES += \
-    gatekeeper.msm8953 \
-    keystore.msm8953 \
     libactuator_dw9763 \
     libactuator_dw9763_ofilm_ov12a10 \
     libactuator_dw9763_ofilm_ov13880 \
@@ -338,7 +336,9 @@ PRODUCT_PACKAGES += \
     libremosaic_daemon \
     consumerir.msm8953 \
     fingerprint.fpc.default \
+    gatekeeper.msm8953 \
     gf_fingerprint.goodix.default \
+    keystore.msm8953 \
     libgf_algo \
     libgf_ca \
     libgf_hal \
